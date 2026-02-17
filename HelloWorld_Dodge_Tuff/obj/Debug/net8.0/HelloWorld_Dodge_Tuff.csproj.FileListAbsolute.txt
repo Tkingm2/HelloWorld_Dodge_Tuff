@@ -1,0 +1,14 @@
+C:\Users\DODGETUFF\source\repos\HelloWorld_Dodge_Tuff\HelloWorld_Dodge_Tuff\bin\Debug\net8.0\HelloWorld_Dodge_Tuff.exe
+C:\Users\DODGETUFF\source\repos\HelloWorld_Dodge_Tuff\HelloWorld_Dodge_Tuff\bin\Debug\net8.0\HelloWorld_Dodge_Tuff.deps.json
+C:\Users\DODGETUFF\source\repos\HelloWorld_Dodge_Tuff\HelloWorld_Dodge_Tuff\bin\Debug\net8.0\HelloWorld_Dodge_Tuff.runtimeconfig.json
+C:\Users\DODGETUFF\source\repos\HelloWorld_Dodge_Tuff\HelloWorld_Dodge_Tuff\bin\Debug\net8.0\HelloWorld_Dodge_Tuff.dll
+C:\Users\DODGETUFF\source\repos\HelloWorld_Dodge_Tuff\HelloWorld_Dodge_Tuff\bin\Debug\net8.0\HelloWorld_Dodge_Tuff.pdb
+C:\Users\DODGETUFF\source\repos\HelloWorld_Dodge_Tuff\HelloWorld_Dodge_Tuff\obj\Debug\net8.0\HelloWorld_Dodge_Tuff.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DODGETUFF\source\repos\HelloWorld_Dodge_Tuff\HelloWorld_Dodge_Tuff\obj\Debug\net8.0\HelloWorld_Dodge_Tuff.AssemblyInfoInputs.cache
+C:\Users\DODGETUFF\source\repos\HelloWorld_Dodge_Tuff\HelloWorld_Dodge_Tuff\obj\Debug\net8.0\HelloWorld_Dodge_Tuff.AssemblyInfo.cs
+C:\Users\DODGETUFF\source\repos\HelloWorld_Dodge_Tuff\HelloWorld_Dodge_Tuff\obj\Debug\net8.0\HelloWorld_Dodge_Tuff.csproj.CoreCompileInputs.cache
+C:\Users\DODGETUFF\source\repos\HelloWorld_Dodge_Tuff\HelloWorld_Dodge_Tuff\obj\Debug\net8.0\HelloWorld_Dodge_Tuff.dll
+C:\Users\DODGETUFF\source\repos\HelloWorld_Dodge_Tuff\HelloWorld_Dodge_Tuff\obj\Debug\net8.0\refint\HelloWorld_Dodge_Tuff.dll
+C:\Users\DODGETUFF\source\repos\HelloWorld_Dodge_Tuff\HelloWorld_Dodge_Tuff\obj\Debug\net8.0\HelloWorld_Dodge_Tuff.pdb
+C:\Users\DODGETUFF\source\repos\HelloWorld_Dodge_Tuff\HelloWorld_Dodge_Tuff\obj\Debug\net8.0\HelloWorld_Dodge_Tuff.genruntimeconfig.cache
+C:\Users\DODGETUFF\source\repos\HelloWorld_Dodge_Tuff\HelloWorld_Dodge_Tuff\obj\Debug\net8.0\ref\HelloWorld_Dodge_Tuff.dll
